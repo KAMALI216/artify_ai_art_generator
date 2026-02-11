@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import { motion, useTransform, MotionValue } from 'framer-motion';
+import { motion, MotionValue } from 'framer-motion';
 
 interface GenerativeCanvasProps {
   scrollProgress: MotionValue<number>;
@@ -20,7 +20,7 @@ interface Particle {
 export default function GenerativeCanvas({ scrollProgress }: GenerativeCanvasProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const particles = useRef<Particle[]>([]);
-  const animationFrame = useRef<number>();
+  const animationFrame = useRef<number | null>(null);
 
   useEffect(() => {
     const canvas = canvasRef.current;

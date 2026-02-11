@@ -25,7 +25,7 @@ export default function PromptInput() {
       }`}
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.6, ease: "out", delay: 0.5 }}
+      transition={{ duration: 0.6, ease: "easeOut", delay: 0.5 }}
     >
       <div className="relative flex items-center bg-black/20 rounded-xl overflow-hidden group">
         {/* Sparkle Icon */}
